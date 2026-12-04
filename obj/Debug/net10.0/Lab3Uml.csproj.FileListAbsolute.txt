@@ -1,0 +1,14 @@
+C:\Users\anais\Documents\Lab3Uml\bin\Debug\net10.0\Lab3Uml.exe
+C:\Users\anais\Documents\Lab3Uml\bin\Debug\net10.0\Lab3Uml.deps.json
+C:\Users\anais\Documents\Lab3Uml\bin\Debug\net10.0\Lab3Uml.runtimeconfig.json
+C:\Users\anais\Documents\Lab3Uml\bin\Debug\net10.0\Lab3Uml.dll
+C:\Users\anais\Documents\Lab3Uml\bin\Debug\net10.0\Lab3Uml.pdb
+C:\Users\anais\Documents\Lab3Uml\obj\Debug\net10.0\Lab3Uml.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anais\Documents\Lab3Uml\obj\Debug\net10.0\Lab3Uml.AssemblyInfoInputs.cache
+C:\Users\anais\Documents\Lab3Uml\obj\Debug\net10.0\Lab3Uml.AssemblyInfo.cs
+C:\Users\anais\Documents\Lab3Uml\obj\Debug\net10.0\Lab3Uml.csproj.CoreCompileInputs.cache
+C:\Users\anais\Documents\Lab3Uml\obj\Debug\net10.0\Lab3Uml.dll
+C:\Users\anais\Documents\Lab3Uml\obj\Debug\net10.0\refint\Lab3Uml.dll
+C:\Users\anais\Documents\Lab3Uml\obj\Debug\net10.0\Lab3Uml.pdb
+C:\Users\anais\Documents\Lab3Uml\obj\Debug\net10.0\Lab3Uml.genruntimeconfig.cache
+C:\Users\anais\Documents\Lab3Uml\obj\Debug\net10.0\ref\Lab3Uml.dll
